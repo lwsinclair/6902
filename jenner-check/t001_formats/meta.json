@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_formats",
+  "source_file": "code_to_use/formats.sas",
+  "source_blob_sha": "d88602c7fc8971357678f74c34c6318dd44f8630",
+  "source_commit": "4289d4e9ed19987db04a6617cbc56747e875ba9d",
+  "tier": "real_data",
+  "notes": "PROC FORMAT block defining 19 character formats for HMDA mortgage application variables (loan type, race, sex, lien status, etc.). Self-contained, no external dependencies."
+}

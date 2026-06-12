@@ -1,0 +1,24 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT $loan_type defined (4 ranges).
+NOTE: FORMAT $action_taken defined (8 ranges).
+NOTE: FORMAT $type_of_purchaser defined (10 ranges).
+NOTE: FORMAT $property_type defined (3 ranges).
+NOTE: FORMAT $ethinicity defined (5 ranges).
+NOTE: FORMAT $denial_reason defined (9 ranges).
+NOTE: FORMAT $loan_purpose defined (3 ranges).
+NOTE: FORMAT $race defined (8 ranges).
+NOTE: FORMAT $hoepa_status defined (2 ranges).
+NOTE: FORMAT $occupancy defined (3 ranges).
+NOTE: FORMAT $sex defined (5 ranges).
+NOTE: FORMAT $lien_status defined (4 ranges).
+NOTE: FORMAT $preapproval defined (3 ranges).
+NOTE: FORMAT $error defined (43 ranges).
+NOTE: FORMAT $principal_city_flag defined (2 ranges).
+NOTE: FORMAT $small_county_flag defined (3 ranges).
+NOTE: FORMAT $split_tract_flag defined (2 ranges).
+NOTE: FORMAT $urban_rural_flag defined (4 ranges).

@@ -1,0 +1,81 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to MAX.
+NOTE: DATA apor_raw
+
+NOTE: Processing inline DATALINES (71 lines)
+
+NOTE: Read 71 rows from DATALINES.
+NOTE: Wrote apor_raw (71 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset apor_monthly has 71 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA apor_monthly
+
+
+NOTE: Read 71 rows from apor_monthly.
+NOTE: Wrote apor_monthly (71 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA MORTGAGE30US
+
+NOTE: Processing inline DATALINES (314 lines)
+
+NOTE: Read 314 rows from DATALINES.
+NOTE: Wrote MORTGAGE30US (314 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA MORTPTS30US
+
+NOTE: Processing inline DATALINES (322 lines)
+
+NOTE: Read 322 rows from DATALINES.
+NOTE: Wrote MORTPTS30US (322 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset MORTGAGE30US_monthly has 100 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA MORTGAGE30US_monthly
+
+
+NOTE: Read 100 rows from MORTGAGE30US_monthly.
+NOTE: Wrote MORTGAGE30US_monthly (100 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset MORTPTS30US_monthly has 100 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA MORTPTS30US_monthly
+
+
+NOTE: Read 100 rows from MORTPTS30US_monthly.
+NOTE: Wrote MORTPTS30US_monthly (100 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA thirty_year
+
+NOTE: Stream 1 processed 100 rows, max BY-group size: 5 (O(1) memory verified)
+NOTE: Stream 2 processed 100 rows, max BY-group size: 5 (O(1) memory verified)
+NOTE: Stream 3 processed 71 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote thirty_year (160 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: PROC MEANS statement used.
+NOTE: PROC PRINT data=thirty_year
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: PROC PRINT completed: 20 observations printed, 5 variables

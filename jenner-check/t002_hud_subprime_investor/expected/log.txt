@@ -1,0 +1,23 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: Library SASDATA assigned path=..
+NOTE: DATA work.hud_subprime_investor
+
+NOTE: Processing inline DATALINES (1866 lines)
+
+NOTE: Read 1866 rows from DATALINES.
+NOTE: Wrote work.hud_subprime_investor (1866 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.01 seconds
+  cpu   0.01 seconds
+NOTE: PROC FREQ
+NOTE: Output dataset year_counts has 1 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC PRINT data=year_counts
+
+NOTE: PROC PRINT completed: 1 observations printed, 3 variables
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mh.spec.json
+NOTE: PROC FREQ statement used.

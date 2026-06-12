@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_hud_subprime_investor",
+  "source_file": "code_to_use/hud_subprime_investor.sas",
+  "source_blob_sha": "8b029c8b24614dbd25b0761fcb4910e99a913dbf",
+  "source_commit": "4289d4e9ed19987db04a6617cbc56747e875ba9d",
+  "tier": "real_data",
+  "notes": "HUD subprime and manufactured home lender list (1998-2005) embedded as inline DATALINES. Self-contained DATA step with INFILE DATALINES. Added PROC FREQ summary. libname replaced with local work library."
+}

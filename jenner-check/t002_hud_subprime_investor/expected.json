@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-12T00:40:23Z",
+  "_captured_run_id": "r_019eb94047dd74f08518f2441a41cc70",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA work.hud_subprime_investor",
+    "NOTE: Processing inline DATALINES (1866 lines)",
+    "NOTE: Read 1866 rows from DATALINES.",
+    "NOTE: Wrote work.hud_subprime_investor (1866 rows, 7 columns).",
+    "NOTE: Output dataset year_counts has 1 observations and 3 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

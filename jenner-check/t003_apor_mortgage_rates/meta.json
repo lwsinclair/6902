@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_apor_mortgage_rates",
+  "source_file": "code_to_use/04-reporting.sas",
+  "source_blob_sha": "5fa4eb4c98576768205fafef8d9e324fa65cb12d",
+  "source_commit": "4289d4e9ed19987db04a6617cbc56747e875ba9d",
+  "tier": "real_data",
+  "notes": "APOR vs 30-year fixed mortgage rate spread analysis using actual CSV files from the repo (apor/). Computes monthly averages and spread diff. Hardcoded F:\u0006901\report\u0007por\\ path rewritten to ./input/. Date filter added (2005-2010) to match APOR data range. Character date conversion added for PROC IMPORT compatibility."
+}

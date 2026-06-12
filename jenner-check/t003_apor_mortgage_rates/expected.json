@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-12T00:43:18Z",
+  "_captured_run_id": "r_019eb948345a7fd2bfcbd08d0fe95bb3",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA apor_raw",
+    "NOTE: Processing inline DATALINES (71 lines)",
+    "NOTE: Read 71 rows from DATALINES.",
+    "NOTE: Wrote apor_raw (71 rows, 2 columns).",
+    "NOTE: Processing inline DATALINES (314 lines)"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

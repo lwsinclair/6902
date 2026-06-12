@@ -1,0 +1,13 @@
+                                       HUD Subprime Lender List - Records by Year                                       
+
+ASOFDATE  COUNT  PERCENT
+    1998    100      100
+
+                                       HUD Subprime vs Manufactured Home Lenders                                        
+
+                                                   The FREQ Procedure
+
+                                Cumulative    Cumulative
+mh    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------
+1           100    100.00          100       100.00

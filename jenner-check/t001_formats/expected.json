@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-12T00:39:50Z",
+  "_captured_run_id": "r_019eb93f4a5472d094eb8fcdcaebbee9",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT $loan_type defined (4 ranges).",
+    "NOTE: FORMAT $action_taken defined (8 ranges).",
+    "NOTE: FORMAT $type_of_purchaser defined (10 ranges).",
+    "NOTE: FORMAT $property_type defined (3 ranges).",
+    "NOTE: FORMAT $ethinicity defined (5 ranges)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
